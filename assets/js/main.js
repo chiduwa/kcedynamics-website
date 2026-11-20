@@ -569,13 +569,13 @@ document.addEventListener('DOMContentLoaded', () => {
     else if (href.indexOf('tel:') === 0) method = 'phone';
     if (!method) return;
 
-    // gtag(), not a dataLayer.push: gtag.js is loaded directly on every page
-    // with this property's measurement ID, so this reaches GA4 without any
-    // Tag Manager container work. (ThriveWorks pushes to dataLayer instead,
-    // but its container is configured to forward custom events; this site's
-    // is a different container and is not.)
+    // gtag(), not a dataLayer.push: this site's GTM container does not forward
+    // custom events. send_to is required. Without it the event has no
+    // destination and is dropped: GA4 recorded no contact_click at all from
+    // August to November 2026 (tested 2026-11-20 with beacons captured).
     if (typeof window.gtag === 'function') {
       window.gtag('event', 'contact_click', {
+        send_to: 'G-QSVYSEM7TS',
         method: method,
         // Which page the enquiry came from, so the pages that actually
         // generate work can be told apart from the ones that only get read.
