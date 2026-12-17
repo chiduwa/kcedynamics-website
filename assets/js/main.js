@@ -584,3 +584,9 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 }());
+
+// Keep the footer copyright year current so it never reads as last year
+// on 1 January. The HTML carries a static year as the no-JS fallback.
+document.querySelectorAll("[data-current-year]").forEach(function (el) {
+  el.textContent = String(new Date().getFullYear());
+});
