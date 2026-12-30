@@ -27,12 +27,13 @@ Set out in the company constitution and published at https://kcedynamics.com/abo
 - **Project & Supply Chain Optimisation**: procurement planning, materials scheduling, cost benchmarking, and delivery coordination to reduce construction delays common in Ghana.
 - **Renovations**: structural condition assessment, renovation design, supervised refurbishment, and drainage/roofing/waterproofing upgrades for ageing buildings.
 - **Requote & Estimation**: independent, data-driven cost estimates and requotes based on current Ghanaian market rates, including bills of quantities and review of contractor quotations.
+- **Medical Equipment & Nursing Training Supply**: supply of medical equipment, nursing training equipment and hospital consumables to institutions in Ghana.
 
 ## Key pages
 
 - [Home](https://kcedynamics.com/): overview of the firm, services, and process.
 - [About](https://kcedynamics.com/about.html): company background, vision, motto and values, founder profile, and operating philosophy.
-- [Services](https://kcedynamics.com/services.html): full detail on all six service lines above.
+- [Services](https://kcedynamics.com/services.html): full detail on all seven service lines above.
 - [Projects](https://kcedynamics.com/projects.html): completed work, including drainage infrastructure in Sunyani Odumasi and a residential building in the Ahafo Region.
 - [Careers](https://kcedynamics.com/about.html#careers): career enquiries and applications, now part of the About page.
 - [Contact](https://kcedynamics.com/contact.html): project enquiry form and direct contact details.
